@@ -1,0 +1,24 @@
+{
+  "name": "Auto Aksesorë Hoxha",
+  "short": "Auto Hoxha",
+  "handle": "@autohoxhaa",
+  "slogan": "Cilësi · Garanci · Kualitet",
+  "phone": "069 660 0687",
+  "phoneIntl": "+355696600687",
+  "whatsapp": "355696600687",
+  "whatsappConfirmed": false,
+  "city": "Elbasan",
+  "landmark": "Pranë stacionit të trenit",
+  "street": { "value": "Rruga 25 Nëntori", "confirmed": false },
+  "geo": { "lat": 41.106045, "lng": 20.074566 },
+  "instagram": "https://www.instagram.com/autohoxhaa/",
+  "tiktok": "https://www.tiktok.com/@autohoxhaa",
+  "hours": null,
+  "delivery": {
+    "area": "Transport në gjithë Shqipërinë",
+    "cost": null,
+    "time": null
+  },
+  "payment": null,
+  "returns": null
+}

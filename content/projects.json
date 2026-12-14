@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "moto-karbon-9d",
+    "car": "Motor",
+    "title": "Plastikat e motorit, nga portokalli në karbon 9D",
+    "type": "veshje",
+    "before": ["moto-before", "moto-before2"],
+    "after": ["moto-after", "moto-after2", "moto-after3"],
+    "featured": true
+  },
+  {
+    "slug": "w205-piano-black",
+    "car": "Mercedes-Benz C-Class W205",
+    "title": "Shiritat e dritareve, shinat e tavanit dhe fundi i parakolpit në piano black",
+    "type": "veshje",
+    "after": ["w205-front", "w205-roof", "w205-side", "w205-door", "w205-pillar", "w205-trim", "w205-rear", "w205-grille"],
+    "featured": true
+  },
+  {
+    "slug": "golf-5-difuzor-r32",
+    "car": "Volkswagen Golf 5",
+    "title": "Difuzor R32, nga rafti te makina",
+    "type": "pjese",
+    "before": ["r32-diffuser-part"],
+    "after": ["golf5-r32-fitted"],
+    "featured": true
+  },
+  {
+    "slug": "golf-6-fenere-r-line",
+    "car": "Volkswagen Golf 6",
+    "title": "Fenerë R-Line, të montuar te punishtja",
+    "type": "fenere",
+    "before": ["shop-rline"],
+    "after": ["golf6-rline"],
+    "featured": true
+  },
+  { "slug": "audi-a6-ambient", "car": "Audi A6", "title": "Dritë ambienti Bi-Color", "type": "ambient", "after": ["a6-ambient", "a6-2016-ambient", "a6-2016b-ambient", "a6-2016c-ambient"] },
+  { "slug": "mercedes-e-ambient", "car": "Mercedes-Benz E-Class", "title": "Dritë ambienti në dyer dhe panel", "type": "ambient", "after": ["e-class-ambient", "w212-ambient"] },
+  { "slug": "s-class-ambient", "car": "Mercedes-Benz S-Class 2012", "title": "Dritë ambienti, 13.000 Lekë me montim", "type": "ambient", "after": ["s-class-ambient"] },
+  { "slug": "audi-a5-ambient", "car": "Audi A5", "title": "Dritë ambienti me dy zona", "type": "ambient", "after": ["a5-ambient"] },
+  { "slug": "audi-a4-ambient", "car": "Audi A4 2017", "title": "Dritë ambienti, edhe në panel", "type": "ambient", "after": ["a4-ambient"] },
+  { "slug": "audi-q5-ambient", "car": "Audi Q5", "title": "Dritë ambienti Bi-Color", "type": "ambient", "after": ["q5-ambient"] },
+  { "slug": "audi-a3-ambient", "car": "Audi A3", "title": "Dritë ambienti", "type": "ambient", "after": ["a3-ambient"] },
+  { "slug": "bmw-f10-ambient", "car": "BMW Seria 5 F10", "title": "Dritë ambienti Bi-Color", "type": "ambient", "after": ["f10-ambient"] },
+  { "slug": "cls-ambient", "car": "Mercedes-Benz CLS", "title": "Dritë ambienti", "type": "ambient", "after": ["cls-ambient"] },
+  { "slug": "w212-piano-black", "car": "Mercedes-Benz E-Class W212", "title": "Veshjet e drurit në piano black", "type": "veshje", "after": ["w212-piano"] },
+  { "slug": "karbon-brenda", "car": "Brendësi makine", "title": "Veshje me karbon 5D dhe 9D", "type": "veshje", "after": ["carbon-9d", "carbon-5d"] },
+  { "slug": "golf-6-batman", "car": "Volkswagen Golf 6", "title": "Kapakë Batman me sinjal dinamik", "type": "pjese", "after": ["golf6-batman"] },
+  { "slug": "range-rover-h7", "car": "Range Rover Sport", "title": "Llamba LED H7", "type": "fenere", "after": ["range-rover-h7"] }
+]

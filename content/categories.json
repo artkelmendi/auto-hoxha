@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "drite-ambienti",
+    "name": "Dritë ambienti",
+    "short": "Ambient Light, 220 ngjyra",
+    "image": "a6-ambient",
+    "subs": []
+  },
+  {
+    "slug": "body-kit",
+    "name": "Body kit & parakolpë",
+    "short": "Komplete të plota dhe parakolpë",
+    "image": "gti-kit",
+    "subs": [
+      {
+        "slug": "kite-te-plota",
+        "name": "Body kit të plota",
+        "image": "r32-kit"
+      },
+      {
+        "slug": "parakolpe",
+        "name": "Parakolpë",
+        "image": "gti-bumper-r32"
+      },
+      {
+        "slug": "pragje",
+        "name": "Pragje anësore",
+        "image": "gti-skirts"
+      }
+    ]
+  },
+  {
+    "slug": "difuzore-buze",
+    "name": "Difuzorë, buzë & spoilerë",
+    "short": "Pjesë për pjesën e përparme dhe të pasme",
+    "image": "r32-diffuser-part",
+    "subs": [
+      {
+        "slug": "difuzore",
+        "name": "Difuzorë",
+        "image": "r32-diffuser"
+      },
+      {
+        "slug": "buze",
+        "name": "Buzë",
+        "image": "golf-lip"
+      },
+      {
+        "slug": "spoilere",
+        "name": "Spoilerë",
+        "image": "w204-spoiler"
+      }
+    ]
+  },
+  {
+    "slug": "fenere",
+    "name": "Fenerë & LED",
+    "short": "Fenerë, xhama dhe llamba",
+    "image": "golf6-rline",
+    "subs": [
+      {
+        "slug": "fenere-komplet",
+        "name": "Fenerë",
+        "image": "golf6-rline"
+      },
+      {
+        "slug": "llamba",
+        "name": "Llamba LED & ksenon",
+        "image": "range-rover-h7"
+      },
+      {
+        "slug": "xhama-fenere",
+        "name": "Xhama fenerësh",
+        "image": "x5-glass"
+      }
+    ]
+  },
+  {
+    "slug": "aksesore",
+    "name": "Pasqyra & aksesorë",
+    "short": "Kapakë pasqyrash, maska dhe më shumë",
+    "image": "batman-golf",
+    "subs": [
+      {
+        "slug": "kapake-pasqyre",
+        "name": "Kapakë pasqyrash",
+        "image": "batman-golf"
+      },
+      {
+        "slug": "sinjale-dinamike",
+        "name": "Sinjale dinamike",
+        "image": "golf6-batman"
+      },
+      {
+        "slug": "maska",
+        "name": "Maska",
+        "image": "w204-grille"
+      }
+    ]
+  }
+]

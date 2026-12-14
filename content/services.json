@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "drite-ambienti",
+    "name": "Montim drite ambienti",
+    "summary": "Kiti Bi-Color me 220 ngjyra, i montuar në gjithë makinën: këmbët, dorezat, dyert, paneli dhe timoni.",
+    "points": [
+      "Kit + montim: 13.000 Lekë",
+      "Kontroll nga telefoni, dy zona",
+      "Garanci e përhershme"
+    ],
+    "price": {
+      "lek": 13000,
+      "fitting": "included"
+    },
+    "product": "ambient-light-220-ngjyra",
+    "images": [
+      "a6-ambient",
+      "e-class-ambient",
+      "s-class-ambient"
+    ],
+    "duration": null,
+    "placeholders": [
+      "duration"
+    ]
+  },
+  {
+    "slug": "veshje-karbon",
+    "name": "Veshje me karbon dhe piano black",
+    "summary": "Folie karbon 5D deri 9D dhe piano black: veshjet e brendshme, shiritat e kromit, shinat e tavanit, fundi i parakolpit, plastikat e motorit.",
+    "points": [
+      "Karbon 5D, 9D",
+      "Piano black me shkëlqim",
+      "Edhe për motorë"
+    ],
+    "price": {
+      "lek": 6000,
+      "fitting": "included",
+      "from": true
+    },
+    "images": [
+      "carbon-9d",
+      "w205-trim",
+      "moto-after"
+    ],
+    "duration": null,
+    "placeholders": [
+      "price",
+      "duration"
+    ],
+    "priceDummy": true
+  },
+  {
+    "slug": "riparim-fenere",
+    "name": "Riparim dhe ndërrim fenerësh",
+    "summary": "Rregullojmë fenerët, ndërrojmë xhamat dhe vendosim llamba LED H7 ose ksenon D3S.",
+    "points": [
+      "Xhama të rinj, p.sh. BMW X5",
+      "LED H7, ksenon D3S",
+      "D3S me garanci 1 vit"
+    ],
+    "price": {
+      "lek": 3000,
+      "fitting": "included",
+      "from": true
+    },
+    "images": [
+      "x5-glass",
+      "range-rover-h7",
+      "shop-rline"
+    ],
+    "duration": null,
+    "placeholders": [
+      "price",
+      "duration"
+    ],
+    "priceDummy": true
+  },
+  {
+    "slug": "erresim-fenere",
+    "name": "Errësim fenerësh dhe stopash",
+    "summary": "Errësojmë fenerët e përparmë dhe stopat e pasme.",
+    "points": [
+      "Fenerë të përparmë",
+      "Stopa të pasme"
+    ],
+    "price": {
+      "lek": 4000,
+      "fitting": "included",
+      "from": true
+    },
+    "images": [
+      "web-tail-tinted"
+    ],
+    "duration": null,
+    "placeholders": [
+      "price",
+      "duration",
+      "web-photo"
+    ],
+    "priceDummy": true
+  },
+  {
+    "slug": "montim-pjese",
+    "name": "Montim body kit, difuzorësh dhe buzësh",
+    "summary": "Pjesët që merr te ne, i montojmë te punishtja: difuzorë, buzë, spoilerë, pragje, fenerë R-Line, maska.",
+    "points": [
+      "Difuzorë dhe buzë",
+      "Fenerë R-Line",
+      "Body kit të plota"
+    ],
+    "price": {
+      "lek": 2000,
+      "fitting": "included",
+      "from": true
+    },
+    "images": [
+      "golf5-r32-fitted",
+      "golf6-rline",
+      "w204-spoiler"
+    ],
+    "duration": null,
+    "placeholders": [
+      "price",
+      "duration"
+    ],
+    "priceDummy": true
+  },
+  {
+    "slug": "pasqyra-aksesore",
+    "name": "Pasqyra, maska dhe aksesorë",
+    "summary": "Kapakë pasqyrash Batman, sinjale dinamike, maska, antena shark dhe aksesorë të vegjël për brendësinë.",
+    "points": [
+      "Kapakë Batman",
+      "Sinjale dinamike",
+      "Maska Diamond"
+    ],
+    "price": {
+      "lek": 1500,
+      "fitting": "included",
+      "from": true
+    },
+    "images": [
+      "golf6-batman",
+      "w204-grille",
+      "mirror-inox"
+    ],
+    "duration": null,
+    "placeholders": [
+      "price",
+      "duration"
+    ],
+    "priceDummy": true
+  }
+]
