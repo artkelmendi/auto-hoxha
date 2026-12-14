@@ -25,6 +25,18 @@ export default function Header() {
     past the first screen), comes back after a 60 px scroll up, and slides back in on its own
     once the visitor stops scrolling for a moment.
   */
+  // the hero fills exactly the screen under the header: tell the CSS how tall the header is
+  const noteRef = useRef<HTMLParagraphElement>(null);
+  const headRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const set = () => document.documentElement.style.setProperty("--head", `${(noteRef.current?.offsetHeight ?? 0) + (headRef.current?.offsetHeight ?? 0)}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    if (noteRef.current) ro.observe(noteRef.current);
+    if (headRef.current) ro.observe(headRef.current);
+    return () => ro.disconnect();
+  }, []);
+
   useEffect(() => {
     let raf = 0;
     let idle: ReturnType<typeof setTimeout> | undefined;
@@ -83,12 +95,12 @@ export default function Header() {
 
   return (
     <>
-      <p className="top-note">
+      <p className="top-note" ref={noteRef}>
         <span className="inline-flex items-center gap-1.5"><Pin width={14} aria-hidden /> {SITE.landmark}, {SITE.city}</span>
         <span className="max-[640px]:hidden inline-flex items-center gap-1.5 ml-5"><Wrench width={14} aria-hidden /> Montim te punishtja jonë</span>
         <span className="max-[860px]:hidden inline-flex items-center gap-1.5 ml-5"><Truck width={14} aria-hidden /> Dërgesa 24–48h në gjithë Shqipërinë</span>
       </p>
-      <header className={`site-top ${solid ? "is-solid" : ""} ${hidden && !open ? "is-hidden" : ""}`}>
+      <header ref={headRef} className={`site-top ${solid ? "is-solid" : ""} ${hidden && !open ? "is-hidden" : ""}`}>
         <div className="wrap bar">
           <Link href="/" className="logo-chip" aria-label="Auto Aksesorë Hoxha, faqja kryesore">
             <img src={asset("/brand/auto-hoxha-logo.svg")} alt="" width={48} height={48} />
