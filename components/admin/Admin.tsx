@@ -167,7 +167,7 @@ function ProductForm({ start, isNew, cats, makes, taken, onSave, onClose }: { st
   };
 
   return (
-    <div className="fixed inset-0 z-[120] bg-black/40 flex justify-end" onClick={onClose}>
+    <div data-lenis-prevent className="fixed inset-0 z-[120] bg-black/40 flex justify-end" onClick={onClose}>
       <div className="w-full max-w-[640px] h-full bg-white overflow-y-auto" onClick={(e) => e.stopPropagation()}>
         <div className="sticky top-0 z-10 bg-white border-b border-line px-5 h-16 flex items-center justify-between">
           <b className="text-[17px]">{isNew ? "Produkt i ri" : "Ndrysho produktin"}</b>
@@ -593,7 +593,7 @@ export default function Admin() {
   });
 
   return (
-    <div className="fixed inset-0 z-[110] bg-bone overflow-y-auto">
+    <div data-lenis-prevent className="fixed inset-0 z-[110] bg-bone overflow-y-auto">
       <header className="sticky top-0 z-20 bg-white border-b border-line">
         <div className="max-w-[1100px] mx-auto px-4 h-16 flex items-center gap-3">
           <b className="text-[16px] mr-auto">Paneli · Auto Hoxha</b>
@@ -763,7 +763,7 @@ export default function Admin() {
 
 function Shell({ children }: { children: ReactNode }) {
   return (
-    <div className="fixed inset-0 z-[110] bg-bone grid place-items-center p-4">
+    <div data-lenis-prevent className="fixed inset-0 z-[110] bg-bone grid place-items-center p-4">
       <div className="w-full max-w-[400px] bg-white border border-line rounded-[16px] p-6">{children}</div>
     </div>
   );

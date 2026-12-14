@@ -6,6 +6,7 @@ import OrderSheet from "@/components/OrderSheet";
 import CarPicker from "@/components/CarPicker";
 import Motion from "@/components/Motion";
 import PageCurtain from "@/components/PageCurtain";
+import Consent from "@/components/Consent";
 import { SITE } from "@/lib/data";
 import { asset } from "@/lib/asset";
 import "./globals.css";
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <CarPicker />
         <Motion />
         <PageCurtain />
+        <Consent />
       </body>
     </html>
   );

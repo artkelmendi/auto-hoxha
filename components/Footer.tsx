@@ -1,3 +1,4 @@
+import { ConsentLink } from "./Consent";
 import Link from "next/link";
 import { NAV } from "@/components/nav";
 import CarLogo from "@/components/CarLogo";
@@ -56,7 +57,7 @@ export default function Footer() {
           <Pin width={15} /> {SITE.landmark}, {SITE.city}
         </a>
         <span>
-          © {new Date().getFullYear()} {SITE.name} · Harta © OpenStreetMap
+          © {new Date().getFullYear()} {SITE.name} · Harta © OpenStreetMap · <ConsentLink className="hover:text-white underline-offset-2 hover:underline" />
         </span>
       </div>
     </footer>
