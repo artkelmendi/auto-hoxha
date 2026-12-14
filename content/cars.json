@@ -1,54 +1,138 @@
 [
   {
-    "slug": "volkswagen",
     "name": "Volkswagen",
+    "slug": "volkswagen",
     "models": [
-      { "slug": "golf-4", "name": "Golf 4" },
-      { "slug": "golf-5", "name": "Golf 5" },
-      { "slug": "golf-6", "name": "Golf 6" },
-      { "slug": "golf-7", "name": "Golf 7" },
-      { "slug": "polo", "name": "Polo" },
-      { "slug": "passat-cc", "name": "Passat CC" }
+      {
+        "name": "Golf 4",
+        "slug": "golf-4"
+      },
+      {
+        "name": "Golf 5",
+        "slug": "golf-5"
+      },
+      {
+        "name": "Golf 6",
+        "slug": "golf-6"
+      },
+      {
+        "name": "Golf 7",
+        "slug": "golf-7"
+      },
+      {
+        "name": "Polo",
+        "slug": "polo"
+      },
+      {
+        "name": "Passat CC",
+        "slug": "passat-cc"
+      }
     ]
   },
   {
-    "slug": "audi",
     "name": "Audi",
+    "slug": "audi",
     "models": [
-      { "slug": "a3", "name": "A3" },
-      { "slug": "a4", "name": "A4" },
-      { "slug": "a5", "name": "A5" },
-      { "slug": "a6", "name": "A6" },
-      { "slug": "a7", "name": "A7" },
-      { "slug": "q5", "name": "Q5" },
-      { "slug": "q8", "name": "Q8" }
+      {
+        "name": "A3",
+        "slug": "a3"
+      },
+      {
+        "name": "A4",
+        "slug": "a4"
+      },
+      {
+        "name": "A5",
+        "slug": "a5"
+      },
+      {
+        "name": "A6",
+        "slug": "a6"
+      },
+      {
+        "name": "A7",
+        "slug": "a7"
+      },
+      {
+        "name": "Q5",
+        "slug": "q5"
+      },
+      {
+        "name": "Q8",
+        "slug": "q8"
+      }
     ]
   },
   {
-    "slug": "mercedes-benz",
     "name": "Mercedes-Benz",
+    "slug": "mercedes-benz",
     "models": [
-      { "slug": "w203", "name": "C-Class W203" },
-      { "slug": "w204", "name": "C-Class W204" },
-      { "slug": "w205", "name": "C-Class W205" },
-      { "slug": "w210", "name": "E-Class W210" },
-      { "slug": "w211", "name": "E-Class W211" },
-      { "slug": "w212", "name": "E-Class W212" },
-      { "slug": "w213", "name": "E-Class W213" },
-      { "slug": "cls", "name": "CLS" },
-      { "slug": "w140", "name": "S-Class W140" },
-      { "slug": "w220", "name": "S-Class W220" },
-      { "slug": "s-class", "name": "S-Class (2012)" },
-      { "slug": "ml-w166", "name": "ML W166" }
+      {
+        "name": "C-Class W203",
+        "slug": "w203"
+      },
+      {
+        "name": "C-Class W204",
+        "slug": "w204"
+      },
+      {
+        "name": "C-Class W205",
+        "slug": "w205"
+      },
+      {
+        "name": "E-Class W210",
+        "slug": "w210"
+      },
+      {
+        "name": "E-Class W211",
+        "slug": "w211"
+      },
+      {
+        "name": "E-Class W212",
+        "slug": "w212"
+      },
+      {
+        "name": "E-Class W213",
+        "slug": "w213"
+      },
+      {
+        "name": "CLS",
+        "slug": "cls"
+      },
+      {
+        "name": "S-Class W140",
+        "slug": "w140"
+      },
+      {
+        "name": "S-Class W220",
+        "slug": "w220"
+      },
+      {
+        "name": "S-Class (2012)",
+        "slug": "s-class"
+      },
+      {
+        "name": "ML W166",
+        "slug": "ml-w166"
+      }
     ]
   },
   {
-    "slug": "bmw",
     "name": "BMW",
+    "slug": "bmw",
     "models": [
-      { "slug": "e60", "name": "Seria 5 E60" },
-      { "slug": "f10", "name": "Seria 5 F10" },
-      { "slug": "x5-e70", "name": "X5 (2008–2013)" }
+      {
+        "name": "Seria 5 E60",
+        "slug": "e60"
+      },
+      {
+        "name": "Seria 5 F10",
+        "slug": "f10"
+      },
+      {
+        "name": "X5 (2008–2013)",
+        "slug": "x5-e70"
+      }
     ]
   }
 ]

@@ -1,29 +1,13 @@
 [
   {
-    "slug": "ambient-light-220-ngjyra",
-    "name": "Ambient Light Bi-Color, 220 ngjyra",
-    "category": "drite-ambienti",
+    "fast": true,
     "fits": "universal",
-    "fitNote": "E kemi montuar te Audi A3, A4, A5, A6, Q5, Mercedes C, E, S dhe CLS, BMW F10 dhe Golf. Për makinë tjetër, pyet në WhatsApp.",
+    "name": "Ambient Light Bi-Color, 220 ngjyra",
+    "slug": "ambient-light-220-ngjyra",
     "price": {
       "lek": 13000,
       "fitting": "included"
     },
-    "summary": "Kiti i plotë i dritës së ambientit, i montuar te punishtja jonë në Elbasan.",
-    "details": [
-      "220 ngjyra, Bi-Color",
-      "Kontroll nga aplikacioni në telefon",
-      "Dy zona që ndryshojnë ngjyrë veç e veç",
-      "Memorie, ndizet vetë kur ndez makinën",
-      "Garanci e përhershme"
-    ],
-    "includes": [
-      "4 drita poshtë këmbëve",
-      "4 drita te dorezat e dyerve",
-      "4 shirita në dyer",
-      "1 shirit në panel",
-      "1 shirit i shkurtër pranë timonit"
-    ],
     "images": [
       "a6-ambient",
       "e-class-ambient",
@@ -32,640 +16,656 @@
       "a4-ambient",
       "q5-ambient"
     ],
-    "featured": true,
     "source": [
       "DV_BohKDGMb",
       "DgxMq-xshA3",
       "DTugB4LjEMV"
     ],
+    "details": [
+      "220 ngjyra, Bi-Color",
+      "Kontroll nga aplikacioni në telefon",
+      "Dy zona që ndryshojnë ngjyrë veç e veç",
+      "Memorie, ndizet vetë kur ndez makinën",
+      "Garanci e përhershme"
+    ],
+    "fitNote": "E kemi montuar te Audi A3, A4, A5, A6, Q5, Mercedes C, E, S dhe CLS, BMW F10 dhe Golf. Për makinë tjetër, pyet në WhatsApp.",
+    "summary": "Kiti i plotë i dritës së ambientit, i montuar te punishtja jonë në Elbasan.",
+    "category": "drite-ambienti",
+    "featured": true,
+    "includes": [
+      "4 drita poshtë këmbëve",
+      "4 drita te dorezat e dyerve",
+      "4 shirita në dyer",
+      "1 shirit në panel",
+      "1 shirit i shkurtër pranë timonit"
+    ],
     "placeholders": [
       "delivery"
-    ],
-    "fast": true
+    ]
   },
   {
-    "slug": "difuzor-r32-golf-5",
-    "name": "Difuzor R32 për Golf 5",
-    "category": "difuzore-buze",
     "sub": "difuzore",
+    "fast": true,
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Difuzor R32 për Golf 5",
+    "slug": "difuzor-r32-golf-5",
     "price": {
       "lek": 14000,
       "fitting": "ask"
     },
-    "summary": "Difuzori i pasmë në stilin R32, me dy dalje në mes.",
-    "details": [
-      "E kemi montuar te Golf 5, shih foton e fundit",
-      "Dërgim me postë në gjithë Shqipërinë"
-    ],
     "images": [
       "r32-diffuser",
       "r32-diffuser-part",
       "golf5-r32-fitted"
     ],
-    "featured": true,
     "source": [
       "C-sT5s-t4tS",
       "DOamPNqjKUW",
       "C_uxNThtSk9"
     ],
+    "details": [
+      "E kemi montuar te Golf 5, shih foton e fundit",
+      "Dërgim me postë në gjithë Shqipërinë"
+    ],
+    "summary": "Difuzori i pasmë në stilin R32, me dy dalje në mes.",
+    "category": "difuzore-buze",
+    "featured": true,
     "placeholders": [
       "fitting",
       "delivery"
-    ],
-    "fast": true
+    ]
   },
   {
-    "slug": "difuzor-r32-akrapovic",
-    "name": "Difuzor R32 + 2 maja marmite Akrapovic karbon 5D",
-    "category": "difuzore-buze",
     "sub": "difuzore",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Difuzor R32 + 2 maja marmite Akrapovic karbon 5D",
+    "slug": "difuzor-r32-akrapovic",
     "price": {
       "lek": 20000,
       "fitting": "ask"
     },
-    "summary": "Difuzori R32 për Golf 5 bashkë me dy maja marmite Akrapovic me karbon 5D.",
-    "details": [
-      "Në postim: transport brenda 24 orëve"
-    ],
     "images": [
       "r32-akrapovic"
     ],
-    "featured": false,
     "source": [
       "DCY3nPCNbfM"
     ],
+    "details": [
+      "Në postim: transport brenda 24 orëve"
+    ],
+    "summary": "Difuzori R32 për Golf 5 bashkë me dy maja marmite Akrapovic me karbon 5D.",
+    "category": "difuzore-buze",
+    "featured": false,
     "placeholders": [
       "fitting"
     ]
   },
   {
-    "slug": "body-kit-r32-golf-5",
-    "name": "Body kit R32 për Golf 5, i kompletuar",
-    "category": "body-kit",
     "sub": "kite-te-plota",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Body kit R32 për Golf 5, i kompletuar",
+    "slug": "body-kit-r32-golf-5",
     "price": {
       "lek": 29000,
       "fitting": "ask"
     },
-    "summary": "Komplet i plotë R32: parakolp i përparmë me grila, pragje anësore dhe parakolp i pasmë.",
-    "details": [],
     "images": [
       "r32-kit"
     ],
-    "featured": true,
     "source": [
       "post r32"
     ],
+    "details": [],
+    "summary": "Komplet i plotë R32: parakolp i përparmë me grila, pragje anësore dhe parakolp i pasmë.",
+    "category": "body-kit",
+    "featured": true,
     "placeholders": [
       "fitting",
       "photo"
     ]
   },
   {
-    "slug": "body-kit-gti-golf-5",
-    "name": "Body kit GTI për Golf 5",
-    "category": "body-kit",
     "sub": "kite-te-plota",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Body kit GTI për Golf 5",
+    "slug": "body-kit-gti-golf-5",
     "price": {
       "lek": 33000,
       "fitting": "ask"
     },
-    "priceNote": "Çmim oferte nga një postim i mëparshëm",
-    "summary": "Body kit GTI për Golf 5, me grilën e kuqe GTI.",
-    "details": [],
     "images": [
       "gti-kit"
     ],
-    "featured": true,
     "source": [
       "DCRYRHAtnEE"
     ],
+    "details": [],
+    "summary": "Body kit GTI për Golf 5, me grilën e kuqe GTI.",
+    "category": "body-kit",
+    "featured": true,
+    "priceNote": "Çmim oferte nga një postim i mëparshëm",
     "placeholders": [
       "price",
       "fitting"
     ]
   },
   {
-    "slug": "parakolp-gti-difuzor-r32",
-    "name": "Parakolp GTI + difuzor R32 për Golf 5",
-    "category": "body-kit",
     "sub": "parakolpe",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Parakolp GTI + difuzor R32 për Golf 5",
+    "slug": "parakolp-gti-difuzor-r32",
     "price": {
       "lek": 22000,
       "fitting": "ask"
     },
-    "summary": "Parakolp i përparmë GTI dhe difuzor R32, plastikë.",
-    "details": [
-      "Plastikë, prodhim Tajvani, jo rezinë turke"
-    ],
     "images": [
       "gti-bumper-r32"
     ],
-    "featured": false,
     "source": [
       "C4Ns96wtUrK"
     ],
+    "details": [
+      "Plastikë, prodhim Tajvani, jo rezinë turke"
+    ],
+    "summary": "Parakolp i përparmë GTI dhe difuzor R32, plastikë.",
+    "category": "body-kit",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "pragje-gti-golf-5",
-    "name": "Pragje anësore GTI për Golf 5",
-    "category": "body-kit",
     "sub": "pragje",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Pragje anësore GTI për Golf 5",
+    "slug": "pragje-gti-golf-5",
     "price": {
       "lek": 9000,
       "fitting": "ask"
     },
-    "summary": "Bordura anësore GTI origjinale, të zeza mat.",
+    "images": [
+      "gti-skirts"
+    ],
+    "source": [
+      "DMfnj04txNi"
+    ],
     "details": [
       "Origjinale, të zeza mat",
       "Mundësi transporti me postë"
     ],
-    "images": [
-      "gti-skirts"
-    ],
+    "summary": "Bordura anësore GTI origjinale, të zeza mat.",
+    "category": "body-kit",
     "featured": false,
-    "source": [
-      "DMfnj04txNi"
-    ],
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "body-kit-w212",
-    "name": "Body kit Upgrade për Mercedes E-Class W212",
-    "category": "body-kit",
     "sub": "kite-te-plota",
     "fits": [
       "mercedes-benz/w212"
     ],
+    "name": "Body kit Upgrade për Mercedes E-Class W212",
+    "slug": "body-kit-w212",
     "price": {
       "lek": 85000,
       "fitting": "ask"
     },
-    "summary": "Komplet për pamjen e re: parakolp, kofano, parafango dhe fenerë.",
-    "details": [],
     "images": [
       "w212-kit"
     ],
-    "featured": false,
     "source": [
       "post w212"
     ],
+    "details": [],
+    "summary": "Komplet për pamjen e re: parakolp, kofano, parafango dhe fenerë.",
+    "category": "body-kit",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "photo"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "buze-golf-5-6-7",
-    "name": "Buzë e përparme për Golf 5, 6 dhe 7",
-    "category": "difuzore-buze",
     "sub": "buze",
+    "fast": true,
     "fits": [
       "volkswagen/golf-5",
       "volkswagen/golf-6",
       "volkswagen/golf-7"
     ],
+    "name": "Buzë e përparme për Golf 5, 6 dhe 7",
+    "slug": "buze-golf-5-6-7",
     "price": {
       "lek": 4500,
       "fitting": "ask"
     },
-    "summary": "Buzë (lip) për parakolpin e përparmë.",
-    "details": [],
     "images": [
       "golf-lip"
     ],
-    "featured": false,
     "source": [
       "C7jTzxPNrn2"
     ],
+    "details": [],
+    "summary": "Buzë (lip) për parakolpin e përparmë.",
+    "category": "difuzore-buze",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "buze-edition-30",
-    "name": "Buzë Edition 30 për Golf 5",
-    "category": "difuzore-buze",
     "sub": "buze",
     "fits": [
       "volkswagen/golf-5"
     ],
+    "name": "Buzë Edition 30 për Golf 5",
+    "slug": "buze-edition-30",
     "price": {
       "lek": 5500,
       "fitting": "ask"
     },
-    "summary": "Buzë e përparme në stilin Edition 30.",
-    "details": [],
     "images": [
       "edition30-lip"
     ],
-    "featured": false,
     "source": [
       "DCJZ3jrt2Oz"
     ],
+    "details": [],
+    "summary": "Buzë e përparme në stilin Edition 30.",
+    "category": "difuzore-buze",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "buze-universale",
-    "name": "Buzë universale",
-    "category": "difuzore-buze",
     "sub": "buze",
+    "fast": true,
     "fits": "universal",
-    "fitNote": "Universale. Pyet në WhatsApp nëse i shkon parakolpit tënd.",
+    "name": "Buzë universale",
+    "slug": "buze-universale",
     "price": {
       "lek": 2500,
       "fitting": "ask"
     },
-    "summary": "Buzë universale për parakolpin e përparmë.",
-    "details": [],
     "images": [
       "web-lip"
     ],
-    "featured": true,
     "source": [
       "TikTok"
     ],
+    "details": [],
+    "fitNote": "Universale. Pyet në WhatsApp nëse i shkon parakolpit tënd.",
+    "summary": "Buzë universale për parakolpin e përparmë.",
+    "category": "difuzore-buze",
+    "featured": true,
     "placeholders": [
       "web-photo",
       "fitting",
       "delivery"
-    ],
-    "fast": true
+    ]
   },
   {
-    "slug": "difuzor-audi-a3",
-    "name": "Difuzor për Audi A3",
-    "category": "difuzore-buze",
     "sub": "difuzore",
     "fits": [
       "audi/a3"
     ],
+    "name": "Difuzor për Audi A3",
+    "slug": "difuzor-audi-a3",
     "price": {
       "lek": 8500,
       "fitting": "ask"
     },
-    "summary": "Difuzor i pasmë për Audi A3.",
-    "details": [
-      "Transport online"
-    ],
     "images": [
       "a3-diffuser"
     ],
-    "featured": false,
     "source": [
       "DIdddgjoAuh"
     ],
+    "details": [
+      "Transport online"
+    ],
+    "summary": "Difuzor i pasmë për Audi A3.",
+    "category": "difuzore-buze",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "spoiler-w204",
-    "name": "Spoiler bagazhi për Mercedes W204",
-    "category": "difuzore-buze",
     "sub": "spoilere",
     "fits": [
       "mercedes-benz/w204"
     ],
+    "name": "Spoiler bagazhi për Mercedes W204",
+    "slug": "spoiler-w204",
     "price": {
       "lek": 4000,
       "fitting": "ask"
     },
-    "summary": "Bisht bagazhi për C-Class W204.",
-    "details": [],
     "images": [
       "w204-spoiler"
     ],
-    "featured": false,
     "source": [
       "C9KE3ypt9Pu"
     ],
+    "details": [],
+    "summary": "Bisht bagazhi për C-Class W204.",
+    "category": "difuzore-buze",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "fenere-r-line-golf-6-7",
-    "name": "Fenerë R-Line për Golf 6 dhe Golf 7",
-    "category": "fenere",
     "sub": "fenere-komplet",
     "fits": [
       "volkswagen/golf-6",
       "volkswagen/golf-7"
     ],
+    "name": "Fenerë R-Line për Golf 6 dhe Golf 7",
+    "slug": "fenere-r-line-golf-6-7",
     "price": {
       "lek": 28000,
       "fitting": "ask"
     },
-    "summary": "Fenerë të përparmë R-Line, të montuar te punishtja.",
-    "details": [
-      "Montim te punishtja"
-    ],
     "images": [
       "golf6-rline",
       "shop-rline"
     ],
-    "featured": true,
     "source": [
       "DfhoD1pMfvx",
       "DgSp3u1sRW6"
     ],
+    "details": [
+      "Montim te punishtja"
+    ],
+    "summary": "Fenerë të përparmë R-Line, të montuar te punishtja.",
+    "category": "fenere",
+    "featured": true,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "llamba-led-h7",
-    "name": "Llamba LED H7",
-    "category": "fenere",
     "sub": "llamba",
+    "fast": true,
     "fits": "universal",
-    "fitNote": "Për makina me llamba H7.",
+    "name": "Llamba LED H7",
+    "slug": "llamba-led-h7",
     "price": {
       "lek": 3000,
       "fitting": "ask"
     },
-    "summary": "Llamba LED H7, me garanci.",
-    "details": [
-      "Me garanci"
-    ],
     "images": [
       "range-rover-h7"
     ],
-    "featured": false,
     "source": [
       "C4VQynbNq-J"
     ],
+    "details": [
+      "Me garanci"
+    ],
+    "fitNote": "Për makina me llamba H7.",
+    "summary": "Llamba LED H7, me garanci.",
+    "category": "fenere",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "warranty",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "llamba-ksenon-d3s",
-    "name": "Llamba ksenon D3S",
-    "category": "fenere",
     "sub": "llamba",
+    "fast": true,
     "fits": "universal",
-    "fitNote": "Për makina me llamba D3S.",
+    "name": "Llamba ksenon D3S",
+    "slug": "llamba-ksenon-d3s",
     "price": {
       "lek": 4500,
       "fitting": "ask"
     },
-    "summary": "Llamba ksenon D3S, me garanci 1 vit.",
-    "details": [
-      "Garanci 1 vit"
-    ],
     "images": [
       "web-xenon"
     ],
-    "featured": false,
     "source": [
       "TikTok"
     ],
+    "details": [
+      "Garanci 1 vit"
+    ],
+    "fitNote": "Për makina me llamba D3S.",
+    "summary": "Llamba ksenon D3S, me garanci 1 vit.",
+    "category": "fenere",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "web-photo",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "xhama-fenere-bmw-x5",
-    "name": "Xhama fenerësh për BMW X5 (2008–2013)",
-    "category": "fenere",
     "sub": "xhama-fenere",
     "fits": [
       "bmw/x5-e70"
     ],
+    "name": "Xhama fenerësh për BMW X5 (2008–2013)",
+    "slug": "xhama-fenere-bmw-x5",
     "price": {
       "lek": 7000,
       "fitting": "ask"
     },
-    "summary": "Xhama të rinj për fenerët e përparmë.",
-    "details": [
-      "Ndërrimin e bëjmë te punishtja"
-    ],
     "images": [
       "x5-glass"
     ],
-    "featured": false,
     "source": [
       "DS2E_O1jDxK"
     ],
+    "details": [
+      "Ndërrimin e bëjmë te punishtja"
+    ],
+    "summary": "Xhama të rinj për fenerët e përparmë.",
+    "category": "fenere",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "kapake-batman-golf-w204",
-    "name": "Kapakë pasqyrash Batman për Golf 5, Golf 6 dhe W204",
-    "category": "aksesore",
     "sub": "kapake-pasqyre",
+    "fast": true,
     "fits": [
       "volkswagen/golf-5",
       "volkswagen/golf-6",
       "mercedes-benz/w204"
     ],
+    "name": "Kapakë pasqyrash Batman për Golf 5, Golf 6 dhe W204",
+    "slug": "kapake-batman-golf-w204",
     "price": {
       "lek": 3500,
       "fitting": "ask"
     },
-    "summary": "Kapakë pasqyrash në stilin Batman, të zinj me shkëlqim.",
-    "details": [],
     "images": [
       "batman-golf"
     ],
-    "featured": false,
     "source": [
       "C2prmo4Ncav"
     ],
+    "details": [],
+    "summary": "Kapakë pasqyrash në stilin Batman, të zinj me shkëlqim.",
+    "category": "aksesore",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "kapake-batman-w204-w205",
-    "name": "Kapakë pasqyrash Batman për Mercedes W204 dhe W205",
-    "category": "aksesore",
     "sub": "kapake-pasqyre",
+    "fast": true,
     "fits": [
       "mercedes-benz/w204",
       "mercedes-benz/w205"
     ],
+    "name": "Kapakë pasqyrash Batman për Mercedes W204 dhe W205",
+    "slug": "kapake-batman-w204-w205",
     "price": {
       "lek": 4000,
       "fitting": "ask"
     },
-    "summary": "Kapakë pasqyrash në stilin Batman për C-Class.",
-    "details": [],
     "images": [
       "batman-benz"
     ],
-    "featured": false,
     "source": [
       "C5ffLOAthmS"
     ],
+    "details": [],
+    "summary": "Kapakë pasqyrash në stilin Batman për C-Class.",
+    "category": "aksesore",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "batman-sinjal-dinamik-golf-6",
-    "name": "Kapakë Batman me sinjal dinamik për Golf 6",
-    "category": "aksesore",
     "sub": "sinjale-dinamike",
     "fits": [
       "volkswagen/golf-6"
     ],
+    "name": "Kapakë Batman me sinjal dinamik për Golf 6",
+    "slug": "batman-sinjal-dinamik-golf-6",
     "price": {
       "lek": 7500,
       "fitting": "ask"
     },
-    "summary": "Kapakë pasqyrash Batman bashkë me sinjale dinamike.",
-    "details": [],
     "images": [
       "golf6-batman"
     ],
-    "featured": false,
     "source": [
       "DFM50G2I4EW"
     ],
+    "details": [],
+    "summary": "Kapakë pasqyrash Batman bashkë me sinjale dinamike.",
+    "category": "aksesore",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani"
+    ]
   },
   {
-    "slug": "maske-diamond-w204",
-    "name": "Maskë Diamond me logo me dritë për Mercedes W204",
-    "category": "aksesore",
     "sub": "maska",
+    "fast": true,
     "fits": [
       "mercedes-benz/w204"
     ],
+    "name": "Maskë Diamond me logo me dritë për Mercedes W204",
+    "slug": "maske-diamond-w204",
     "price": {
       "lek": 8000,
       "fitting": "ask"
     },
-    "summary": "Maska e përparme Diamond, me logo që ndriçon.",
-    "details": [],
     "images": [
       "w204-grille"
     ],
-    "featured": false,
     "source": [
       "C_2yWw4tuRU"
     ],
+    "details": [],
+    "summary": "Maska e përparme Diamond, me logo që ndriçon.",
+    "category": "aksesore",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   },
   {
-    "slug": "kapake-inoks-pasqyre-mercedes",
-    "name": "Kapakë inoks për pasqyrat, Mercedes W210, W220, W140",
-    "category": "aksesore",
     "sub": "kapake-pasqyre",
+    "fast": true,
     "fits": [
       "mercedes-benz/w210",
       "mercedes-benz/w220",
       "mercedes-benz/w140"
     ],
+    "name": "Kapakë inoks për pasqyrat, Mercedes W210, W220, W140",
+    "slug": "kapake-inoks-pasqyre-mercedes",
     "price": {
       "lek": 3000,
       "fitting": "ask"
     },
-    "summary": "Kapakë pasqyrash prej inoksi.",
-    "details": [],
     "images": [
       "mirror-inox"
     ],
-    "featured": false,
     "source": [
       "DPYjV9-DGEa"
     ],
+    "details": [],
+    "summary": "Kapakë pasqyrash prej inoksi.",
+    "category": "aksesore",
+    "featured": false,
+    "priceNote": "Çmim shembull, jo nga dyqani",
+    "priceDummy": true,
     "placeholders": [
       "price",
       "fitting",
       "delivery"
-    ],
-    "priceDummy": true,
-    "priceNote": "Çmim shembull, jo nga dyqani",
-    "fast": true
+    ]
   }
 ]

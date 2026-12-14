@@ -1,101 +1,101 @@
 [
   {
-    "slug": "drite-ambienti",
     "name": "Dritë ambienti",
-    "short": "Ambient Light, 220 ngjyra",
+    "slug": "drite-ambienti",
+    "subs": [],
     "image": "a6-ambient",
-    "subs": []
+    "short": "Ambient Light, 220 ngjyra"
   },
   {
-    "slug": "body-kit",
     "name": "Body kit & parakolpë",
-    "short": "Komplete të plota dhe parakolpë",
-    "image": "gti-kit",
+    "slug": "body-kit",
     "subs": [
       {
-        "slug": "kite-te-plota",
         "name": "Body kit të plota",
+        "slug": "kite-te-plota",
         "image": "r32-kit"
       },
       {
-        "slug": "parakolpe",
         "name": "Parakolpë",
+        "slug": "parakolpe",
         "image": "gti-bumper-r32"
       },
       {
-        "slug": "pragje",
         "name": "Pragje anësore",
+        "slug": "pragje",
         "image": "gti-skirts"
       }
-    ]
+    ],
+    "image": "gti-kit",
+    "short": "Komplete të plota dhe parakolpë"
   },
   {
-    "slug": "difuzore-buze",
     "name": "Difuzorë, buzë & spoilerë",
-    "short": "Pjesë për pjesën e përparme dhe të pasme",
-    "image": "r32-diffuser-part",
+    "slug": "difuzore-buze",
     "subs": [
       {
-        "slug": "difuzore",
         "name": "Difuzorë",
+        "slug": "difuzore",
         "image": "r32-diffuser"
       },
       {
-        "slug": "buze",
         "name": "Buzë",
+        "slug": "buze",
         "image": "golf-lip"
       },
       {
-        "slug": "spoilere",
         "name": "Spoilerë",
+        "slug": "spoilere",
         "image": "w204-spoiler"
       }
-    ]
+    ],
+    "image": "r32-diffuser-part",
+    "short": "Pjesë për pjesën e përparme dhe të pasme"
   },
   {
-    "slug": "fenere",
     "name": "Fenerë & LED",
-    "short": "Fenerë, xhama dhe llamba",
-    "image": "golf6-rline",
+    "slug": "fenere",
     "subs": [
       {
-        "slug": "fenere-komplet",
         "name": "Fenerë",
+        "slug": "fenere-komplet",
         "image": "golf6-rline"
       },
       {
-        "slug": "llamba",
         "name": "Llamba LED & ksenon",
+        "slug": "llamba",
         "image": "range-rover-h7"
       },
       {
-        "slug": "xhama-fenere",
         "name": "Xhama fenerësh",
+        "slug": "xhama-fenere",
         "image": "x5-glass"
       }
-    ]
+    ],
+    "image": "golf6-rline",
+    "short": "Fenerë, xhama dhe llamba"
   },
   {
-    "slug": "aksesore",
     "name": "Pasqyra & aksesorë",
-    "short": "Kapakë pasqyrash, maska dhe më shumë",
-    "image": "batman-golf",
+    "slug": "aksesore",
     "subs": [
       {
-        "slug": "kapake-pasqyre",
         "name": "Kapakë pasqyrash",
+        "slug": "kapake-pasqyre",
         "image": "batman-golf"
       },
       {
-        "slug": "sinjale-dinamike",
         "name": "Sinjale dinamike",
+        "slug": "sinjale-dinamike",
         "image": "golf6-batman"
       },
       {
-        "slug": "maska",
         "name": "Maska",
+        "slug": "maska",
         "image": "w204-grille"
       }
-    ]
+    ],
+    "image": "batman-golf",
+    "short": "Kapakë pasqyrash, maska dhe më shumë"
   }
 ]
