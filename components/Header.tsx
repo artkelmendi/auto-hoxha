@@ -20,18 +20,33 @@ export default function Header() {
   const setOpen = (v: boolean) => setOpenAt(v ? path : null);
   const last = useRef(0);
 
-  // solid bar after the first bit of scroll; hides while scrolling down, back on the way up
+  /*
+    Solid bar after the first bit of scroll. It hides only after a real scroll down (160 px in one go,
+    past the first screen), comes back after a 60 px scroll up, and slides back in on its own
+    once the visitor stops scrolling for a moment.
+  */
   useEffect(() => {
     let raf = 0;
+    let idle: ReturnType<typeof setTimeout> | undefined;
+    let anchor = window.scrollY; // where the current scroll direction started
+    let dir = 0;
     const onScroll = () => {
       if (raf) return;
       raf = requestAnimationFrame(() => {
         raf = 0;
         const y = window.scrollY;
         setSolid(y > 24);
-        setHidden(y > 420 && y > last.current + 4);
-        if (y < last.current - 4 || y < 420) setHidden(false);
+        const d = Math.sign(y - last.current);
+        if (d && d !== dir) {
+          dir = d;
+          anchor = last.current;
+        }
+        if (y < 600) setHidden(false);
+        else if (dir > 0 && y - anchor > 160) setHidden(true);
+        else if (dir < 0 && anchor - y > 60) setHidden(false);
         last.current = y;
+        clearTimeout(idle);
+        idle = setTimeout(() => setHidden(false), 1100);
       });
     };
     onScroll();
@@ -39,6 +54,7 @@ export default function Header() {
     return () => {
       window.removeEventListener("scroll", onScroll);
       cancelAnimationFrame(raf);
+      clearTimeout(idle);
     };
   }, []);
 

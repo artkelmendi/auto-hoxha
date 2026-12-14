@@ -217,10 +217,12 @@ html.show-ph .ph-tag {
   background: #fff;
   color: var(--color-ink);
   border-bottom: 1px solid var(--color-line);
-  transition: transform 0.4s var(--ease-out-expo), box-shadow 0.3s;
+  /* coming back: a soft slide down */
+  transition: transform 0.7s var(--ease-out-expo), box-shadow 0.3s;
 }
 .site-top.is-solid { box-shadow: 0 6px 20px -14px #0003; }
-.site-top.is-hidden { transform: translateY(-100%); }
+/* going away: quicker, so it never lingers half-way */
+.site-top.is-hidden { transform: translateY(-100%); transition-duration: 0.35s; box-shadow: none; }
 .site-top .bar { height: 68px; display: flex; align-items: center; gap: 18px; }
 .logo-chip {
   width: 52px;
