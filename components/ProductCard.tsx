@@ -13,7 +13,7 @@ export function fitLabel(p: Product) {
   return sameMake ? `${make} ${names.join(", ")}` : p.fits.map((k) => carName(k)).join(", ");
 }
 
-export default function ProductCard({ p, sizes = "(max-width: 700px) 80vw, 33vw", reveal = true }: { p: Product; sizes?: string; reveal?: boolean }) {
+export default function ProductCard({ p, sizes = "(max-width: 700px) 78vw, 340px", reveal = true }: { p: Product; sizes?: string; reveal?: boolean }) {
   return (
     <Link href={`/katalogu/${p.slug}/`} className="card group h-full" data-reveal={reveal ? "" : undefined}>
       <div className={`card-img ${p.placeholders.includes("photo") || p.placeholders.includes("web-photo") ? "ph-box" : ""}`}>

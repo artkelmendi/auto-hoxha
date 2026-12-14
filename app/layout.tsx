@@ -12,7 +12,7 @@ import { asset } from "@/lib/asset";
 import "./globals.css";
 
 // one family everywhere, as on igjirafa.com: Inter (text 400, headings 600–700)
-const inter = Inter({ variable: "--font-inter", subsets: ["latin", "latin-ext"] });
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"] }); // ë and ç are in the basic Latin set
 
 const DESCRIPTION =
   "Aksesorë makinash dhe punishte montimi në Elbasan, pranë stacionit të trenit: dritë ambienti, body kit, difuzorë, fenerë, veshje karbon. Porosi në WhatsApp, transport në gjithë Shqipërinë.";

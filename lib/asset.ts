@@ -1,4 +1,7 @@
 import { RATIOS } from "@/lib/data";
+import mdJson from "@/content/photo-md.json";
+
+const MD = new Set(mdJson as string[]);
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -17,7 +20,7 @@ export const img = (name: string, size: "" | "-sm" | "-xs" = "") =>
 export function photo(name: string, sizes = "(max-width: 700px) 100vw, 50vw") {
   return {
     src: img(name),
-    srcSet: `${img(name, "-sm")} 480w, ${img(name)} 1080w`,
+    srcSet: `${img(name, "-sm")} 480w, ${MD.has(name) ? `${asset(`/img/${name}-md.webp`)} 720w, ` : ""}${img(name)} 1080w`,
     sizes,
     decoding: "async" as const,
   };

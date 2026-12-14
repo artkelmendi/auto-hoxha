@@ -92,7 +92,8 @@ WEB_PHOTOS = {
 
 def save(img: Image.Image, name: str) -> int:
     total = 0
-    for suffix, max_w in (("", 1080), ("-sm", 480)):
+    sizes = [("", 1080), ("-sm", 480)] + ([("-md", 720)] if img.width > 760 else [])  # -md: phones with sharp screens
+    for suffix, max_w in sizes:
         im = img
         if im.width > max_w:
             im = im.resize((max_w, round(im.height * max_w / im.width)), Image.LANCZOS)
@@ -142,3 +143,11 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    list_md()
+
+
+def list_md() -> None:
+    """content/photo-md.json: photos that have a 720 px twin (lib/asset.ts adds it to srcset)."""
+    import json
+    names = sorted(f.name[: -len("-md.webp")] for f in OUT.glob("*-md.webp"))
+    (OUT.parent.parent / "content" / "photo-md.json").write_text(json.dumps(names) + "\n", encoding="utf-8")

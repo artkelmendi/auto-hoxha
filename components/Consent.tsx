@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { asset, img } from "@/lib/asset";
-import { PRODUCTS } from "@/lib/data";
 
 /*
   Cookie notice. "Prano të gjitha" also turns on the photo cache (public/sw.js): photos are kept on
@@ -25,6 +24,8 @@ async function enableCache() {
   const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
   if (conn?.saveData || /2g/.test(conn?.effectiveType ?? "")) return;
   const sw = reg.active ?? (await navigator.serviceWorker.ready).active;
+  // the product list loads only here, so it isn't part of every page's first download
+  const { PRODUCTS } = await import("@/lib/data");
   const urls = PRODUCTS.filter((p) => p.images[0]).map((p) => new URL(img(p.images[0], "-sm"), location.href).href);
   const idle = (window as Window & { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500));
   idle(() => sw?.postMessage({ type: "warm", urls }));
