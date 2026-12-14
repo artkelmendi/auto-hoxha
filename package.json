@@ -7,10 +7,12 @@
     "dev": "next dev -p 3082",
     "build": "next build",
     "postbuild": "node tools/fix-export.mjs out",
-    "lint": "eslint"
+    "lint": "eslint",
+    "prebuild": "node tools/pull-content.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
+    "@supabase/supabase-js": "^2.120.0",
     "gsap": "^3.15.1",
     "lenis": "^1.3.30",
     "next": "16.5.1",

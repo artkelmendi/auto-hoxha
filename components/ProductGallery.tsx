@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { photo, asset } from "@/lib/asset";
+import { photo, img } from "@/lib/asset";
 
 /** Swipe on phones (scroll-snap), thumbnails on bigger screens. */
 export default function ProductGallery({ images, alt }: { images: string[]; alt: string }) {
@@ -41,7 +41,7 @@ export default function ProductGallery({ images, alt }: { images: string[]; alt:
         <div className="scroller gap-2 mt-3">
           {images.map((n, k) => (
             <button key={n} onClick={() => go(k)} aria-label={`Foto ${k + 1}`} aria-current={i === k} className={`w-16 h-16 md:w-[72px] md:h-[72px] rounded-[14px] overflow-hidden flex-none border-2 transition-colors ${i === k ? "border-crimson" : "border-transparent opacity-70 hover:opacity-100"}`}>
-              <img src={asset(`/img/${n}-xs.webp`)} alt="" width={72} height={72} className="w-full h-full object-cover" loading="lazy" />
+              <img src={img(n, "-xs")} alt="" width={72} height={72} className="w-full h-full object-cover" loading="lazy" />
             </button>
           ))}
         </div>

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { onOrder, type OrderRequest } from "@/lib/events";
 import { setMyCar, getMyCar } from "@/lib/my-car";
 import { MAKES, SERVICES, SITE, carName, fits, getProduct, lek } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, img as imgSrc } from "@/lib/asset";
 import { waLink, telLink } from "@/lib/order";
 import { lockScroll } from "@/lib/motion";
 import { Box, Close, WhatsApp, Wrench } from "@/components/Icons";
@@ -95,7 +95,7 @@ export default function OrderSheet() {
         <div className="flex items-start gap-3.5">
           {img && (
             <div className="w-[64px] h-[64px] rounded-[16px] overflow-hidden flex-none bg-mist">
-              <img src={asset(`/img/${img}-xs.webp`)} alt="" width={64} height={64} className="w-full h-full object-cover" />
+              <img src={imgSrc(img, "-xs")} alt="" width={64} height={64} className="w-full h-full object-cover" />
             </div>
           )}
           <div className="min-w-0 flex-1">

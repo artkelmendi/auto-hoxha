@@ -7,3 +7,7 @@ next-env.d.ts
 media/
 previews/
 shots/
+
+# Supabase settings (public by design; only listed admins can write)
+.env
+.env.local

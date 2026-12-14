@@ -13,7 +13,7 @@ import CarLogo from "@/components/CarLogo";
 import CarButton from "@/components/CarButton";
 import { Arrow, Box, Clock, Phone, Pin, Shield, Truck, WhatsApp, Wrench } from "@/components/Icons";
 import { CATEGORIES, MAKES, PRODUCTS, PROJECTS, SERVICES, SITE, fits, fromPrice, lek } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, img } from "@/lib/asset";
 import { directionsLink, telLink, waLink } from "@/lib/order";
 
 export default function Home() {
@@ -39,7 +39,7 @@ export default function Home() {
             const from = fromPrice(PRODUCTS.filter((p) => p.category === c.slug));
             return (
               <Link key={c.slug} href={`/katalogu/${c.slug}/`} className="cat-tile" data-reveal="pop">
-                <img src={asset(`/img/${c.image}-xs.webp`)} alt="" width={88} height={88} loading="lazy" />
+                <img src={img(c.image, "-xs")} alt="" width={88} height={88} loading="lazy" />
                 <b>{c.name}</b>
                 {from && (
                   <small>

@@ -6,16 +6,25 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const asset = (p: string) => `${BASE}${p}`;
 
 /**
-  Props for one of his photos (public/img/<name>.webp + a 480-px "-sm" twin for phones).
-  `sizes` says how wide the photo shows, so phones pick the small file.
+  A photo by name, in one of three sizes ("" 1080 px, "-sm" 480 px, "-xs" 128 px).
+  His original photos live in public/img/<name>.webp; photos added in /admin are full
+  storage URLs without the extension (…/p/abc-r750), with the same three twins.
 */
+export const img = (name: string, size: "" | "-sm" | "-xs" = "") =>
+  name.startsWith("http") ? `${name}${size}.webp` : asset(`/img/${name}${size}.webp`);
+
+/** Props for a responsive photo; `sizes` says how wide it shows, so phones pick the small file. */
 export function photo(name: string, sizes = "(max-width: 700px) 100vw, 50vw") {
   return {
-    src: asset(`/img/${name}.webp`),
-    srcSet: `${asset(`/img/${name}-sm.webp`)} 480w, ${asset(`/img/${name}.webp`)} 1080w`,
+    src: img(name),
+    srcSet: `${img(name, "-sm")} 480w, ${img(name)} 1080w`,
     sizes,
     decoding: "async" as const,
   };
 }
 
-export const ratio = (name: string) => RATIOS[name] ?? 0.8;
+/** height / width; uploads carry it in their name ("-r750" = 0.75) */
+export const ratio = (name: string) => {
+  const m = name.match(/-r(\d{3,4})$/);
+  return m ? +m[1] / 1000 : (RATIOS[name] ?? 0.8);
+};

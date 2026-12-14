@@ -6,7 +6,7 @@ import { useSearchParams } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
 import CarLogo from "@/components/CarLogo";
 import { CATEGORIES, MAKES, PRODUCTS, carName, findSection, fits, lek, type Product } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { img } from "@/lib/asset";
 import { useMyCar, setMyCar } from "@/lib/my-car";
 import { openOrder } from "@/lib/events";
 import { gsap, lockScroll, prefersReducedMotion } from "@/lib/motion";
@@ -199,7 +199,7 @@ export default function Catalogue({ section }: { section?: string }) {
         <div className="scroller bleed tiles pb-1" role="list">
           {tiles.map((t) => (
             <Link key={t.href} href={t.href} className={`tile ${t.on ? "is-on" : ""}`} role="listitem" aria-current={t.on ? "page" : undefined}>
-              <img src={asset(`/img/${t.image}-xs.webp`)} alt="" width={44} height={44} loading="lazy" />
+              <img src={img(t.image, "-xs")} alt="" width={44} height={44} loading="lazy" />
               <span>
                 <b>{t.name}</b>
                 <small>{t.n} {t.n === 1 ? "artikull" : "artikuj"}</small>

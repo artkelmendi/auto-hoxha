@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, type CSSProperties } from "react";
 import { Arrow } from "@/components/Icons";
-import { asset, photo } from "@/lib/asset";
+import { asset, photo, img } from "@/lib/asset";
 import { CATEGORIES, SITE } from "@/lib/data";
 
 /*
@@ -103,7 +103,7 @@ export default function Hero() {
         <div className="hero-cats scroller bleed">
           {CATEGORIES.map((c, i) => (
             <Link key={c.slug} href={`/katalogu/${c.slug}/`} className="cat-pill" style={{ "--i": i } as CSSProperties}>
-              <img src={asset(`/img/${c.image}-xs.webp`)} alt="" width={34} height={34} loading="lazy" />
+              <img src={img(c.image, "-xs")} alt="" width={34} height={34} loading="lazy" />
               {c.name}
             </Link>
           ))}

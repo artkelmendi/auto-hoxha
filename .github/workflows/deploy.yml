@@ -1,9 +1,13 @@
 name: Deploy to GitHub Pages
 
+# Builds on every push, and every 15 minutes checks whether the owner saved something in /admin
+# (Supabase site_meta.changed_at differs from the live content-version.txt); only then it rebuilds.
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: read
@@ -12,10 +16,30 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
+
+env:
+  NEXT_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.c.outputs.build }}
+    steps:
+      - id: c
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "build=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -z "$NEXT_PUBLIC_SUPABASE_URL" ]; then echo "build=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          db=$(curl -fsS "$NEXT_PUBLIC_SUPABASE_URL/rest/v1/site_meta?select=changed_at" -H "apikey: $NEXT_PUBLIC_SUPABASE_ANON_KEY" | sed -E 's/.*"changed_at":"([^"]*)".*/\1/')
+          live=$(curl -fsS "https://artkelmendi.github.io/auto-hoxha/content-version.txt?t=$(date +%s)" | tr -d '\n\r' || true)
+          echo "db=$db live=$live"
+          if [ -n "$db" ] && [ "$db" != "$live" ]; then echo "build=true" >> "$GITHUB_OUTPUT"; else echo "build=false" >> "$GITHUB_OUTPUT"; fi
+
   build:
+    needs: check
+    if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

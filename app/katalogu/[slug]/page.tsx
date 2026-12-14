@@ -15,7 +15,7 @@ import OrderButton from "@/components/OrderButton";
 import { Chat, Truck, Check, Instagram, Phone, Shield, WhatsApp, Wrench } from "@/components/Icons";
 import { CATEGORIES, PRODUCTS, findSection, fitMake, fromPrice, getCategory, getProduct, lek } from "@/lib/data";
 import { telLink } from "@/lib/order";
-import { asset } from "@/lib/asset";
+import { img } from "@/lib/asset";
 
 export const dynamicParams = false;
 // one route for products, categories and sub-categories (their slugs never overlap)
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: p.name,
     description: `${p.summary} ${p.price ? lek(p.price.lek) + "." : ""} Auto Aksesorë Hoxha, Elbasan.`,
-    openGraph: p.images[0] ? { images: [{ url: asset(`/img/${p.images[0]}.webp`) }] } : undefined,
+    openGraph: p.images[0] ? { images: [{ url: img(p.images[0]) }] } : undefined,
   };
 }
 
