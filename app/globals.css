@@ -721,6 +721,8 @@ html.intro .hero-cats > * { animation: ah-fade-up 0.9s cubic-bezier(0.16, 1, 0.3
 
 /* ---------- reveal on scroll ---------- */
 html.js:not(.no-motion) [data-reveal] { opacity: 0; }
+/* added after the page opened (live catalogue): no animation is waiting for it, so just show it */
+html.js.rv-on [data-reveal]:not([data-rv]) { opacity: 1; }
 
 /* ---------- sheets (order, car picker) ---------- */
 .sheet-backdrop {

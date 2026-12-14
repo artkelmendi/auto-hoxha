@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import { gsap, ScrollTrigger, SplitText, setLenis, prefersReducedMotion, revealsReady } from "@/lib/motion";
@@ -40,6 +40,16 @@ export default function Motion() {
       setLenis(null);
     };
   }, []);
+
+  // Tag the reveal elements this page starts with, before the first paint. Elements without the tag
+  // appear later (the live catalogue from Supabase adds a product or card after load) and the CSS
+  // shows them as they are, instead of leaving them hidden for an animation that never runs.
+  useLayoutEffect(() => {
+    const root = document.documentElement;
+    root.classList.remove("rv-on");
+    document.querySelectorAll<HTMLElement>("[data-reveal]").forEach((el) => (el.dataset.rv = ""));
+    root.classList.add("rv-on");
+  }, [path]);
 
   useEffect(() => {
     if (!location.hash) window.scrollTo(0, 0);

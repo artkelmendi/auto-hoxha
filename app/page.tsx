@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Hero from "@/components/home/Hero";
 import AmbientSpot from "@/components/home/AmbientSpot";
-import ProductCard from "@/components/ProductCard";
 import BeforeAfter from "@/components/BeforeAfter";
 import MapCard from "@/components/MapCard";
 import Photo from "@/components/Photo";
@@ -12,12 +11,12 @@ import OrderButton from "@/components/OrderButton";
 import CarLogo from "@/components/CarLogo";
 import CarButton from "@/components/CarButton";
 import { Arrow, Box, Clock, Phone, Pin, Shield, Truck, WhatsApp, Wrench } from "@/components/Icons";
+import Featured from "@/components/home/Featured";
 import { CATEGORIES, MAKES, PRODUCTS, PROJECTS, SERVICES, SITE, fits, fromPrice, lek } from "@/lib/data";
 import { asset, img } from "@/lib/asset";
 import { directionsLink, telLink, waLink } from "@/lib/order";
 
 export default function Home() {
-  const featured = PRODUCTS.filter((p) => p.featured);
   const pairs = PROJECTS.filter((p) => p.featured && p.before && p.slug !== "moto-karbon-9d");
 
   return (
@@ -113,11 +112,7 @@ export default function Home() {
             </Link>
           </div>
           <div className="scroller bleed snap-x snap-mandatory md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:mx-0 md:px-0 !gap-4 pb-2">
-            {featured.map((p) => (
-              <div key={p.slug} className="snap-start flex-none w-[78vw] max-w-[340px] md:w-auto md:max-w-none">
-                <ProductCard p={p} />
-              </div>
-            ))}
+            <Featured />
           </div>
         </div>
       </section>

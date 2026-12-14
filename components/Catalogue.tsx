@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useSearchParams } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
 import CarLogo from "@/components/CarLogo";
+import { useLive } from "@/lib/live";
 import { CATEGORIES, MAKES, PRODUCTS, carName, findSection, fits, lek, type Product } from "@/lib/data";
 import { img } from "@/lib/asset";
 import { useMyCar, setMyCar } from "@/lib/my-car";
@@ -30,6 +31,7 @@ const price = (p: Product) => p.price?.lek ?? Infinity;
 export default function Catalogue({ section }: { section?: string }) {
   const params = useSearchParams();
   const car = useMyCar();
+  const live = useLive(); // re-filter when the live catalogue from Supabase arrives
   const found = section ? findSection(section) : undefined;
   const cat = found?.cat;
   const sub = found?.sub;
@@ -67,7 +69,10 @@ export default function Catalogue({ section }: { section?: string }) {
     };
   }, [sheet]);
 
-  const inSection = useMemo(() => PRODUCTS.filter((p) => !cat || (p.category === cat.slug && (!sub || p.sub === sub.slug))), [cat, sub]);
+  const inSection = useMemo(() => PRODUCTS.filter((p) => !cat || (p.category === cat.slug && (!sub || p.sub === sub.slug))),
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `live` bumps when PRODUCTS is refilled
+    [cat, sub, live]
+  );
   const make = (car ?? "").split("/")[0];
   const model = (car ?? "").split("/")[1];
 

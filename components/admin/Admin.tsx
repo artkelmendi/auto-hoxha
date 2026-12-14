@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react
 import type { Session } from "@supabase/supabase-js";
 import { BUCKET, db, hasSupabase, photoUrl } from "@/lib/supabase";
 import { img } from "@/lib/asset";
+import { forgetLive } from "@/lib/live";
 import { lek, type Category, type Fitting, type Make, type Product, type Sub } from "@/lib/data";
 
 /*
@@ -481,6 +482,8 @@ export default function Admin() {
   const [products, setProducts] = useState<Row<Product>[]>([]);
   const [cats, setCats] = useState<Row<Category>[]>([]);
   const [makes, setMakes] = useState<Row<Make>[]>([]);
+  // after any save, the shop pages in this browser fetch the fresh catalogue instead of their 60 s copy
+  useEffect(() => forgetLive(), [products, cats, makes]);
   const [edit, setEdit] = useState<{ p: Product; isNew: boolean } | null>(null);
   const [q, setQ] = useState("");
   const [toast, setToast] = useState("");
@@ -604,6 +607,7 @@ export default function Admin() {
             Dil
           </button>
         </div>
+        <Publish />
         <nav className="max-w-[1100px] mx-auto px-4 flex gap-1 overflow-x-auto">
           {(
             [
@@ -620,7 +624,6 @@ export default function Admin() {
       </header>
 
       <main className="max-w-[1100px] mx-auto px-4 py-6">
-        <p className="text-[13.5px] text-ink-2 mb-5">Çdo ndryshim që ruan del në faqe brenda rreth 15 minutave.</p>
 
         {tab === "products" && (
           <>
@@ -757,6 +760,79 @@ export default function Admin() {
           {toast}
         </div>
       )}
+    </div>
+  );
+}
+
+/*
+  Saved changes show in the shop at once (pages fetch the live catalogue, lib/live.ts). The built
+  pages themselves (what Google reads, and the first paint before the live data arrives) refresh on
+  a rebuild: the 15-minute check in the GitHub workflow, or this "Publiko në faqe" button. Compares site_meta.changed_at with the live
+  content-version.txt (written by each build); the button calls publish_site() in Supabase,
+  which starts the GitHub build. Checks again every 15 s while the panel is open.
+*/
+type PubState = "checking" | "same" | "behind" | "publishing" | "done" | "error";
+
+function Publish() {
+  const [state, setState] = useState<PubState>("checking");
+  const [msg, setMsg] = useState("");
+
+  const check = useCallback(async () => {
+    const [{ data }, live] = await Promise.all([
+      db().from("site_meta").select("changed_at").eq("id", 1).single(),
+      fetch(`../content-version.txt?t=${Date.now()}`, { cache: "no-store" })
+        .then((r) => (r.ok ? r.text() : ""))
+        .catch(() => ""),
+    ]);
+    const a = data?.changed_at ? Date.parse(data.changed_at) : NaN;
+    const b = Date.parse(live.trim());
+    const same = !Number.isNaN(a) && a === b;
+    setState((s) => (same ? (s === "publishing" ? "done" : s === "done" ? "done" : "same") : s === "publishing" ? "publishing" : "behind"));
+  }, []);
+
+  useEffect(() => {
+    // first check is deferred a tick so it doesn't set state during the effect itself
+    const first = setTimeout(check, 0);
+    const t = setInterval(check, 15000);
+    return () => {
+      clearTimeout(first);
+      clearInterval(t);
+    };
+  }, [check]);
+
+  const publish = async () => {
+    setState("publishing");
+    setMsg("");
+    const { error } = await db().rpc("publish_site");
+    if (error) {
+      setState("error");
+      setMsg(error.message);
+    }
+  };
+
+  const box = "max-w-[1100px] mx-auto px-4 pb-2 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13.5px]";
+  if (state === "checking") return <div className={`${box} text-ink-3`}>Po kontrolloj faqen…</div>;
+  if (state === "same" || state === "done")
+    return (
+      <div className={`${box} text-[#13795b] font-semibold`}>
+        ✓ {state === "done" ? "U publikua. Edhe faqet për Google janë rifreskuar." : "Faqja është e përditësuar."}
+      </div>
+    );
+  if (state === "publishing")
+    return (
+      <div className={`${box} text-ink-2`}>
+        <span className="inline-block w-3.5 h-3.5 rounded-full border-2 border-crimson border-t-transparent animate-spin" />
+        Po publikohet… zakonisht 2–3 minuta. Mund të vazhdosh punën.
+      </div>
+    );
+  return (
+    <div className={box}>
+      <span className="text-ink-2">
+        {state === "error" ? `Nuk u publikua (${msg}).` : "Ndryshimet duken në faqe menjëherë. Faqet për Google rifreskohen vetë, ose tani:"}
+      </span>
+      <button className="btn btn-red btn-sm" onClick={publish}>
+        Rifresko faqet
+      </button>
     </div>
   );
 }
