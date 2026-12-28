@@ -6,6 +6,7 @@ import { WhatsApp, Phone, Instagram, TikTok, Pin } from "@/components/Icons";
 import { asset } from "@/lib/asset";
 import { MAKES, SITE } from "@/lib/data";
 import { waLink, telLink, mapsLink } from "@/lib/order";
+import DevartLine from "./DevartLine";
 
 export default function Footer() {
   return (
@@ -60,6 +61,7 @@ export default function Footer() {
           © {new Date().getFullYear()} {SITE.name} · Harta © OpenStreetMap · <ConsentLink className="hover:text-white underline-offset-2 hover:underline" />
         </span>
       </div>
+      <div className="wrap pb-5 text-[14px] text-white"><DevartLine heart="#ffffff" dot="#bcd4ff" /></div>
     </footer>
   );
 }
